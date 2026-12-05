@@ -8,7 +8,7 @@ captains pick and ban, it shows which team the draft favours, the best pick for 
 team's win probability once the draft is locked. It reads every draft from three angles: **Meta**,
 **Counterpicks** and **Synergy**.
 
-- **Live app:** _link added after deployment_
+- **Live app:** https://echpochmak-ai-dota2-predictor-tatarskie-fokusi.streamlit.app/
 - **Notebook:** [`dota2_match_prediction.ipynb`](dota2_match_prediction.ipynb), the complete analysis from data download to the final model
 
 > Independent student concept. Not affiliated with or endorsed by the championship organisers.
