@@ -1,0 +1,9 @@
+.git
+.venv
+venv
+__pycache__
+.ipynb_checkpoints
+.claude
+report_draft
+*.pdf
+EchpochmakAI_logo.jpeg
