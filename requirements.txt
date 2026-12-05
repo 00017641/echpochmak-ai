@@ -1,0 +1,26 @@
+# Python 3.12. Direct dependencies of the notebook and the Streamlit app.
+# Exact versions of every package (including sub-dependencies) are in requirements.lock.
+
+# data and machine learning
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.9.1      # must match the version the saved model was trained with
+lightgbm==4.7.0
+scipy==1.17.1
+joblib==1.6.0
+requests==2.32.3
+
+# charts
+matplotlib==3.10.3
+seaborn==0.13.2
+plotly==6.6.0
+pillow==10.4.0
+
+# app
+streamlit==1.52.1
+pyarrow==22.0.0          # used by Streamlit tables; newer versions need NumPy 2
+
+# notebook
+notebook==7.6.6
+ipykernel==6.31.0
+nbformat==5.11.1

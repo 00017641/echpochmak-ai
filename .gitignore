@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local tools and editor settings
+.claude/
+.vscode/
+.idea/
+
+# Not part of the public repository:
+# the coursework report (submitted separately)
+report_draft/
+# the coursework brief
+*.pdf
+# original logo (the app uses assets/echpochmak_logo_512.png)
+EchpochmakAI_logo.jpeg
+
+# OS files
+.DS_Store
+Thumbs.db
