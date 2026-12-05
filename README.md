@@ -63,7 +63,7 @@ Dockerfile                     container for the app
 Requires **Python 3.12**.
 
 ```bash
-git clone https://github.com/nailevr/echpochmak-ai.git
+git clone https://github.com/00017641/echpochmak-ai.git
 cd echpochmak-ai
 python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS / Linux: source .venv/bin/activate
