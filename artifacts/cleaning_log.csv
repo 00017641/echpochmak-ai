@@ -1,0 +1,9 @@
+step,matches,% of downloaded
+Downloaded,150000,100.0
+Duplicate match IDs,0,0.0
+Missing values,0,0.0
+Invalid draft,0,0.0
+Impossible rank,0,0.0
+"Low-skill brackets (Herald, Guardian)",11113,7.41
+Abandoned (< 15 min),261,0.17
+Remaining,138626,92.42
